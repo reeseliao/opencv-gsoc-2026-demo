@@ -5,7 +5,7 @@
 > **Idea:** Better LLMs support in OpenCV (Native Tokenization)
 
 ![Demo Run Screenshot](demo_screenshot.png) 
-*(Note: Replace `demo_screenshot.png` with your actual screenshot file name)*
+
 
 ## 📖 Introduction
 This repository contains a lightweight, **zero-dependency C++ implementation** of the Byte Pair Encoding (BPE) algorithm. It serves as a proof-of-concept (PoC) for my GSoC 2026 proposal: **"Native Tokenization Support for Efficient LLM Inference in OpenCV DNN"**.
