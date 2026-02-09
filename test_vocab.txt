@@ -1,0 +1,5 @@
+Hello 15496
+World 995
+OpenCV 1001
+GSoC 2026
+! 0
